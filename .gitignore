@@ -1,0 +1,13 @@
+# ML Models
+model.pkl
+label_encoder.pkl
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
